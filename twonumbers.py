@@ -1,0 +1,10 @@
+a=10
+b=5
+c=15
+print("a:",a)
+print("b:",b)
+print("c",c)
+print("sum=",a+b+c)
+print("different=",a-b-c)
+print("product=",a*b*c)
+print("quotient=",a/b/c)
